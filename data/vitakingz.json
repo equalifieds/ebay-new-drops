@@ -1,8 +1,8 @@
 {
   "store": "Vitakingz",
   "url": "https://www.ebay.com/str/vitakingz",
-  "scraped_at": "2026-12-12T15:30:13+00:00",
-  "count": 5110,
+  "scraped_at": "2026-12-13T22:40:43+00:00",
+  "count": 5102,
   "seen": [
     "364109863600",
     "364121781894",
@@ -6363,6 +6363,13 @@
       "price": "$39.95"
     },
     {
+      "id": "365666803503",
+      "title": "VitaSlim Plus Weight Loss Drops, Vita Slim + Fat-Burning Formula (30 servs.)",
+      "image": "https://i.ebayimg.com/images/g/RXwAAOSwiD9oSuFG/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/365666803503",
+      "price": "$19.95"
+    },
+    {
       "id": "365669374039",
       "title": "Blue Bear Male Gummies, BlueBear Performance Gummys for Men 60ct",
       "image": "https://i.ebayimg.com/images/g/~EkAAOSwS-VoTFlx/s-l1600.jpg",
@@ -6920,13 +6927,6 @@
       "title": "Cure Fight for Memory - CureFight Brain Health Supplement 60ct",
       "image": "https://i.ebayimg.com/images/g/gQgAAeSw35xolFIB/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/365783185822",
-      "price": "$19.95"
-    },
-    {
-      "id": "365783215221",
-      "title": "Intimax Capsules for Men, Inti Max Male Performance Supplement  60ct",
-      "image": "https://i.ebayimg.com/images/g/dLsAAeSwuQBolFPC/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/365783215221",
       "price": "$19.95"
     },
     {
@@ -7637,13 +7637,6 @@
       "price": "$29.95"
     },
     {
-      "id": "365912446373",
-      "title": "Zanari Gummies - Premium Male Health Support, Formulated for Men - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/7-cAAeSwFvBo6AR-/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/365912446373",
-      "price": "$39.95"
-    },
-    {
       "id": "365912459567",
       "title": "OptiPlax Eye Supplement, Opti Plax Capsules for Healthy Vision - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/nTgAAeSwkV5o6Ai5/s-l1600.jpg",
@@ -8118,13 +8111,6 @@
       "image": "https://i.ebayimg.com/images/g/-FIAAeSwsRlpFfC2/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/365984767172",
       "price": "$29.95"
-    },
-    {
-      "id": "365984767428",
-      "title": "Tonormix Capsules, Premium Formula for Healthy Blood Circulation - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/JXMAAeSwMDlpFfDC/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/365984767428",
-      "price": "$39.95"
     },
     {
       "id": "365984767988",
@@ -9254,6 +9240,13 @@
       "price": "$19.95"
     },
     {
+      "id": "366106179821",
+      "title": "DetoxDrops, Premium Detox Drops for Healthy Gut & Digestive Health - 2 Pack",
+      "image": "https://i.ebayimg.com/images/g/9WEAAeSwqQxpXTJc/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366106179821",
+      "price": "$29.95"
+    },
+    {
       "id": "366106179960",
       "title": "DetoxDrops, Premium Detox Drops for Healthy Gut & Digestive Health - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/3CcAAeSwYfNpXTJl/s-l1600.jpg",
@@ -10085,13 +10078,6 @@
       "image": "https://i.ebayimg.com/images/g/SPgAAeSws-JpZsb2/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366122544062",
       "price": "$19.95"
-    },
-    {
-      "id": "366122544212",
-      "title": "Lipo Flow Drops - Natural Energy, Metabolism & Weight Loss Support - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/RwYAAeSwRI9pZscR/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366122544212",
-      "price": "$29.95"
     },
     {
       "id": "366122544328",
@@ -12143,6 +12129,13 @@
       "image": "https://i.ebayimg.com/images/g/ntAAAeSwOzRpzWTH/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366320371475",
       "price": "$29.95"
+    },
+    {
+      "id": "366320371783",
+      "title": "Honey Sharp Capsules – For Brain Support, Focus, Memory & Clarity - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/8MMAAeSw33xpzWTM/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366320371783",
+      "price": "$39.95"
     },
     {
       "id": "366320372034",
@@ -14700,13 +14693,6 @@
       "price": "$59.95"
     },
     {
-      "id": "366393729341",
-      "title": "JavaTide Capsules, Java Tide Advanced Weight Loss Support Supplement Pills 60ct",
-      "image": "https://i.ebayimg.com/images/g/twwAAeSwZqJp~EXj/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366393729341",
-      "price": "$19.95"
-    },
-    {
       "id": "366393729438",
       "title": "JavaTide Capsules, Java Tide Advanced Weight Loss Support Supplement - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/ut8AAeSwE2Fp~EXp/s-l1600.jpg",
@@ -15853,13 +15839,6 @@
       "image": "https://i.ebayimg.com/images/g/eFQAAeSwd2xqBMnE/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366406848355",
       "price": "$39.95"
-    },
-    {
-      "id": "366406848685",
-      "title": "GlucoTide Capsules, Gluco Tide Official Formula, Blood Support Supplement -5Pack",
-      "image": "https://i.ebayimg.com/images/g/gNgAAeSwdYJqBMnn/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366406848685",
-      "price": "$59.95"
     },
     {
       "id": "366408195777",
@@ -23037,13 +23016,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366528208110",
-      "title": "Derma Essential Capsules – Skin Health Support for Daily Glow & Hydration -3Pack",
-      "image": "https://i.ebayimg.com/images/g/ZSwAAeSwAr9qTShA/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366528208110",
-      "price": "$39.95"
-    },
-    {
       "id": "366528208262",
       "title": "Derma Essential Capsules – Skin Health Support for Daily Glow & Hydration -5Pack",
       "image": "https://i.ebayimg.com/images/g/z9EAAeSwMyxqTShH/s-l1600.jpg",
@@ -27174,13 +27146,6 @@
       "price": "$19.95"
     },
     {
-      "id": "366592533257",
-      "title": "JointySave Capsules, Natural Joint Health & Mobility Support - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/pdsAAeSw6fRqdg3d/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366592533257",
-      "price": "$29.95"
-    },
-    {
       "id": "366592533318",
       "title": "JointySave Capsules, Natural Joint Health & Mobility Support - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/yokAAeSwSG9qdg3j/s-l1600.jpg",
@@ -29617,6 +29582,13 @@
       "price": "$59.95"
     },
     {
+      "id": "366615150734",
+      "title": "Memorx IQ Plus Capsules, Brain Health Support & Memory Pills (60 Count)",
+      "image": "https://i.ebayimg.com/images/g/jrsAAeSwWg9qhVSC/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366615150734",
+      "price": "$19.95"
+    },
+    {
       "id": "366615150903",
       "title": "Memorx IQ Plus Capsules, Brain Health Support & Memory Pills - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/n~YAAeSwkhFqhVSF/s-l1600.jpg",
@@ -30385,6 +30357,13 @@
       "image": "https://i.ebayimg.com/images/g/a0AAAeSw5RdqjUxh/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366627329698",
       "price": "$29.95"
+    },
+    {
+      "id": "366627329754",
+      "title": "Prostivo Capsules, Prostate Support for Men & Urinary Wellness - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/n1cAAeSwUjRqjUxr/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366627329754",
+      "price": "$39.95"
     },
     {
       "id": "366627329893",
@@ -31309,13 +31288,6 @@
       "image": "https://i.ebayimg.com/images/g/jcQAAeSwM89qlFxq/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366638119482",
       "price": "$39.95"
-    },
-    {
-      "id": "366638119880",
-      "title": "Memo Guard Capsules, MemoGuard Advanced Brain & Memory Support - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/aw4AAeSwzMRqlFx4/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366638119880",
-      "price": "$59.95"
     },
     {
       "id": "366641386741",
@@ -34300,13 +34272,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366684176445",
-      "title": "Apex Flow Capsules - Advanced Pills Men for Daily Male Vitality Support (3 Pack)",
-      "image": "https://i.ebayimg.com/images/g/I7cAAeSwryNqsiWR/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366684176445",
-      "price": "$39.95"
-    },
-    {
       "id": "366684176496",
       "title": "Apex Flow Capsules - Advanced Pills Men for Daily Male Vitality Support (5 Pack)",
       "image": "https://i.ebayimg.com/images/g/D9cAAeSwUW5qsiWY/s-l1600.jpg",
@@ -37205,13 +37170,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366723111624",
-      "title": "Flexarin Capsules - Advanced Joint Support for Healthy Joints & Comfort (3 Pack)",
-      "image": "https://i.ebayimg.com/images/g/ekoAAeSwjhhqySVn/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366723111624",
-      "price": "$39.95"
-    },
-    {
       "id": "366723111662",
       "title": "Flexarin Capsules - Advanced Joint Support for Healthy Joints & Comfort (5 Pack)",
       "image": "https://i.ebayimg.com/images/g/giUAAeSwtHBqySVs/s-l1600.jpg",
@@ -37513,13 +37471,6 @@
       "price": "$39.95"
     },
     {
-      "id": "366729597917",
-      "title": "Brain Renew Capsules - BrainRenew Pills, Memory Support Supplement (5 Pack)",
-      "image": "https://i.ebayimg.com/images/g/F0MAAeSwcxhqzTAj/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366729597917",
-      "price": "$59.95"
-    },
-    {
       "id": "366729602125",
       "title": "NervoFlow Drops - Nervo Flow Supplement, Daily Nerve Health Support (30 servs)",
       "image": "https://i.ebayimg.com/images/g/jHIAAeSwJdhqzTFa/s-l1600.jpg",
@@ -37749,13 +37700,6 @@
       "image": "https://i.ebayimg.com/images/g/tNcAAeSwK8dqzoc4/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366731991651",
       "price": "$39.95"
-    },
-    {
-      "id": "366731991717",
-      "title": "VitSlim Capsules - Vit Slim Pills, Weight Management & Metabolism Support (5PK)",
-      "image": "https://i.ebayimg.com/images/g/q8gAAeSw0lhqzoc8/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366731991717",
-      "price": "$59.95"
     },
     {
       "id": "366732007686",
