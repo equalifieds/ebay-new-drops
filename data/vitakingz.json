@@ -1,8 +1,8 @@
 {
   "store": "Vitakingz",
   "url": "https://www.ebay.com/str/vitakingz",
-  "scraped_at": "2026-12-17T14:12:26+00:00",
-  "count": 5141,
+  "scraped_at": "2026-12-17T19:44:54+00:00",
+  "count": 5151,
   "seen": [
     "364109863600",
     "364121781894",
@@ -15965,13 +15965,6 @@
       "image": "https://i.ebayimg.com/images/g/7xQAAeSw3HxqBaH1/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366408222076",
       "price": "$39.95"
-    },
-    {
-      "id": "366408222249",
-      "title": "Cognicept Drops, Cognicept Brain Supplement for Memory, Focus & Clarity- 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/ZMoAAeSw-7BqBaH~/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366408222249",
-      "price": "$59.95"
     },
     {
       "id": "366408252543",
@@ -40530,13 +40523,6 @@
       "price": "$59.95"
     },
     {
-      "id": "366817553093",
-      "title": "Apex Ultra Rest Capsules - Dietary Supplement, Brain & Memory Support (60 Count)",
-      "image": "https://i.ebayimg.com/images/g/WHAAAeSwbQhq~Kaf/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366817553093",
-      "price": "$19.95"
-    },
-    {
       "id": "366817553204",
       "title": "Apex Ultra Rest Capsules - Dietary Supplement, Brain & Memory Support (2 Pack)",
       "image": "https://i.ebayimg.com/images/g/Q14AAeSwMrpq~Kal/s-l1600.jpg",
@@ -40891,6 +40877,90 @@
       "title": "Reviralis Complete Capsules – Advanced Immune Support & Daily Defense (5 Pack)",
       "image": "https://i.ebayimg.com/images/g/YSIAAeSwJyhrItqM/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366886701216",
+      "price": "$59.95"
+    },
+    {
+      "id": "366888862905",
+      "title": "SummerBody Capsules - Healthy Body Shape Support, Summer Body Supplement 60ct",
+      "image": "https://i.ebayimg.com/images/g/0XsAAeSwb1trJCcm/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888862905",
+      "price": "$19.95"
+    },
+    {
+      "id": "366888862968",
+      "title": "SummerBody Capsules - Healthy Body Shape Support, Summer Body Supplement (2Pack)",
+      "image": "https://i.ebayimg.com/images/g/tIsAAeSwMxprJCcq/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888862968",
+      "price": "$29.95"
+    },
+    {
+      "id": "366888863024",
+      "title": "SummerBody Capsules - Healthy Body Shape Support, Summer Body Supplement (3Pack)",
+      "image": "https://i.ebayimg.com/images/g/43gAAeSw7NZrJCcw/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888863024",
+      "price": "$39.95"
+    },
+    {
+      "id": "366888863061",
+      "title": "SummerBody Capsules - Healthy Body Shape Support, Summer Body Supplement (5Pack)",
+      "image": "https://i.ebayimg.com/images/g/5NsAAeSwb1BrJCc4/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888863061",
+      "price": "$59.95"
+    },
+    {
+      "id": "366888868225",
+      "title": "Cartilyn Capsules - Advanced Joint Support for Healthy Joints & Comfort 60ct",
+      "image": "https://i.ebayimg.com/images/g/DLsAAeSwCE9rJCji/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888868225",
+      "price": "$19.95"
+    },
+    {
+      "id": "366888868274",
+      "title": "Cartilyn Capsules - Advanced Joint Support for Healthy Joints & Comfort (2 Pack)",
+      "image": "https://i.ebayimg.com/images/g/MbQAAeSw63trJCjl/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888868274",
+      "price": "$29.95"
+    },
+    {
+      "id": "366888868307",
+      "title": "Cartilyn Capsules - Advanced Joint Support for Healthy Joints & Comfort (3 Pack)",
+      "image": "https://i.ebayimg.com/images/g/6M4AAeSwyolrJCjt/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888868307",
+      "price": "$39.95"
+    },
+    {
+      "id": "366888868340",
+      "title": "Cartilyn Capsules - Advanced Joint Support for Healthy Joints & Comfort (5 Pack)",
+      "image": "https://i.ebayimg.com/images/g/mSsAAeSwYIxrJCjz/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888868340",
+      "price": "$59.95"
+    },
+    {
+      "id": "366888878957",
+      "title": "SodaHoney Boost Male Capsules - Performance Support Supplement for Men 60ct",
+      "image": "https://i.ebayimg.com/images/g/-1oAAeSwliprJCn3/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888878957",
+      "price": "$19.95"
+    },
+    {
+      "id": "366888879095",
+      "title": "SodaHoney Boost Male Capsules - Performance Support Supplement for Men (2 Pack)",
+      "image": "https://i.ebayimg.com/images/g/vQ4AAeSwzmFrJCn8/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888879095",
+      "price": "$29.95"
+    },
+    {
+      "id": "366888879198",
+      "title": "SodaHoney Boost Male Capsules - Performance Support Supplement for Men (3 Pack)",
+      "image": "https://i.ebayimg.com/images/g/Q9EAAeSw1ahrJCoP/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888879198",
+      "price": "$39.95"
+    },
+    {
+      "id": "366888879238",
+      "title": "SodaHoney Boost Male Capsules - Performance Support Supplement for Men (5 Pack)",
+      "image": "https://i.ebayimg.com/images/g/IckAAeSw3u9rJCoW/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888879238",
       "price": "$59.95"
     }
   ]
