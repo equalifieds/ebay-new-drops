@@ -1,8 +1,8 @@
 {
   "store": "Vitakingz",
   "url": "https://www.ebay.com/str/vitakingz",
-  "scraped_at": "2026-12-22T22:02:39+00:00",
-  "count": 5156,
+  "scraped_at": "2026-12-23T03:17:17+00:00",
+  "count": 5151,
   "seen": [
     "364109863600",
     "364121781894",
@@ -4970,13 +4970,6 @@
       "price": "$13.49"
     },
     {
-      "id": "364335061026",
-      "title": "OneShot Keto Capsules- Keto ACV Pills for Advanced Weight Loss - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/1OQAAeSwo41qFoeJ/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/364335061026",
-      "price": "$29.95"
-    },
-    {
       "id": "364335062139",
       "title": "OneShot Keto Capsules- Keto ACV Pills for Advanced Weight Loss - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/J-gAAeSw-8pqFoeU/s-l1600.jpg",
@@ -6062,6 +6055,13 @@
       "price": "$49.95"
     },
     {
+      "id": "365489758728",
+      "title": "Glucocyn Blood Pills, Glucocyn Blood Pressure and Balance Support - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/HusAAOSwsXVn5txR/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/365489758728",
+      "price": "$39.95"
+    },
+    {
       "id": "365514758425",
       "title": "Prostafense Advanced Capsules to Support Prostate Health & Strong Flow 60ct",
       "image": "https://i.ebayimg.com/images/g/OgQAAOSwiLpn9APV/s-l1600.jpg",
@@ -6354,13 +6354,6 @@
       "image": "https://i.ebayimg.com/images/g/aYgAAOSwytNoSt0r/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/365666782874",
       "price": "$19.95"
-    },
-    {
-      "id": "365666783572",
-      "title": "GlucoSense, Advanced Gluco Sense for Blood Support and Healthy Levels - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/26AAAOSwor9oSt0i/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/365666783572",
-      "price": "$39.95"
     },
     {
       "id": "365666803503",
@@ -6710,6 +6703,13 @@
       "title": "(3 Pack) SlimVitax Premium Gummies - Advanced Formula for Weight Loss Support",
       "image": "https://i.ebayimg.com/images/g/9voAAeSwdpxoa9H6/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/365715920154",
+      "price": "$39.95"
+    },
+    {
+      "id": "365716354599",
+      "title": "Mind Vault Supplement, MindVault Advanced Brain Health Support Formula - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/i48AAeSw2g5obB4a/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/365716354599",
       "price": "$39.95"
     },
     {
@@ -8603,6 +8603,13 @@
       "price": "$29.95"
     },
     {
+      "id": "366059879476",
+      "title": "Testoro Liquid Drops, Premium Sublingual Formula for Men, Male Health - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/BSEAAeSwcXppQCPO/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366059879476",
+      "price": "$59.95"
+    },
+    {
       "id": "366059888957",
       "title": "Macular Support Formula, Premium Eye Supplement for Healthy & Clear Eyes 60ct",
       "image": "https://i.ebayimg.com/images/g/4HAAAeSw3ZppQCZx/s-l1600.jpg",
@@ -8685,13 +8692,6 @@
       "image": "https://i.ebayimg.com/images/g/88sAAeSwQxlpQYXM/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366062145961",
       "price": "$29.95"
-    },
-    {
-      "id": "366064324540",
-      "title": "GlycoIQ Capsules, Glyco IQ Blood Balance Support for Overall Health (60ct)",
-      "image": "https://i.ebayimg.com/images/g/EZAAAeSwJmFpQuxX/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366064324540",
-      "price": "$19.95"
     },
     {
       "id": "366064333365",
@@ -9000,6 +9000,13 @@
       "image": "https://i.ebayimg.com/images/g/jG4AAeSwpAVpV9FB/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366097141621",
       "price": "$39.95"
+    },
+    {
+      "id": "366097141783",
+      "title": "Burn Slim Pro, BurnSlim Pro Advanced Weight Loss & Metabolism Support - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/qh8AAeSwkohpV9FE/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366097141783",
+      "price": "$59.95"
     },
     {
       "id": "366097148041",
@@ -9758,6 +9765,13 @@
       "price": "$59.95"
     },
     {
+      "id": "366122466196",
+      "title": "Vigante Capsules, Male Vitality Support & For Healthy Prostate 60ct",
+      "image": "https://i.ebayimg.com/images/g/XpsAAeSwDdBpZrqY/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366122466196",
+      "price": "$19.95"
+    },
+    {
       "id": "366122466242",
       "title": "Vigante Capsules, Male Vitality Support & For Healthy Prostate - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/BFAAAeSwZmVpZrr3/s-l1600.jpg",
@@ -10351,13 +10365,6 @@
       "image": "https://i.ebayimg.com/images/g/6kEAAeSwy8VpZ-LG/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366124701871",
       "price": "$59.95"
-    },
-    {
-      "id": "366127225942",
-      "title": "Audiovita Drops - Audio Vita Oral Drops for Hearing & Ear Health (30servs.)",
-      "image": "https://i.ebayimg.com/images/g/0G4AAeSw4dRpaRnQ/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366127225942",
-      "price": "$19.95"
     },
     {
       "id": "366127226361",
@@ -12304,13 +12311,6 @@
       "image": "https://i.ebayimg.com/images/g/p6EAAeSwT1Bpzn6U/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366322452387",
       "price": "$59.95"
-    },
-    {
-      "id": "366325002696",
-      "title": "Elite Force XL Gummies – Daily Energy, Stamina & Strength Support for Men 60ct",
-      "image": "https://i.ebayimg.com/images/g/iXsAAeSwb1Zpz~LQ/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366325002696",
-      "price": "$19.95"
     },
     {
       "id": "366325002795",
@@ -14350,6 +14350,13 @@
       "price": "$39.95"
     },
     {
+      "id": "366390470615",
+      "title": "Memora Capsules – Premium Supplement for Memory, Focus & Brain Energy - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/cU4AAeSwCB9p-lXE/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366390470615",
+      "price": "$59.95"
+    },
+    {
       "id": "366391439162",
       "title": "HemoPrime Capsules – Hemo Prime Energy & Blood Support Supplement 60ct",
       "image": "https://i.ebayimg.com/images/g/5LwAAeSwvPRp-uVR/s-l1600.jpg",
@@ -15988,13 +15995,6 @@
       "price": "$19.95"
     },
     {
-      "id": "366408451742",
-      "title": "Performa XL Capsules, Male Supplement for Energy, Stamina & Performance - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/4EIAAeSw9fpqBb19/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366408451742",
-      "price": "$29.95"
-    },
-    {
       "id": "366408452128",
       "title": "Performa XL Capsules, Male Supplement for Energy, Stamina & Performance - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/p90AAeSwLDNqBb14/s-l1600.jpg",
@@ -16105,13 +16105,6 @@
       "image": "https://i.ebayimg.com/images/g/mq8AAeSwJy5qByED/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366410818616",
       "price": "$29.95"
-    },
-    {
-      "id": "366410818684",
-      "title": "SlimPal Capsules, Slim Pal Advanced Supplement for Weight Loss & Energy - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/Se4AAeSwzJ1qByEG/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366410818684",
-      "price": "$39.95"
     },
     {
       "id": "366410819161",
@@ -16996,13 +16989,6 @@
       "price": "$59.95"
     },
     {
-      "id": "366421308776",
-      "title": "Mind Bliss Capsules, MindBliss Brain Health Support Supplement Pills 60ct",
-      "image": "https://i.ebayimg.com/images/g/WHAAAeSw7pFqDZ2e/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366421308776",
-      "price": "$19.95"
-    },
-    {
       "id": "366421309064",
       "title": "Mind Bliss Capsules, MindBliss Brain Health Support Supplement Pills - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/Nd8AAeSw4ABqDZ2y/s-l1600.jpg",
@@ -17204,13 +17190,6 @@
       "image": "https://i.ebayimg.com/images/g/ggIAAeSwu-dqDuLH/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366423932742",
       "price": "$29.95"
-    },
-    {
-      "id": "366423933125",
-      "title": "Barilyfe Drops, Liquid Supplement for Blood Support & Metabolism - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/N3QAAeSw9aNqDuLO/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366423933125",
-      "price": "$39.95"
     },
     {
       "id": "366423933738",
@@ -17563,13 +17542,6 @@
       "price": "$39.95"
     },
     {
-      "id": "366430546505",
-      "title": "GTX Male Gummies – Advanced Formula for Men's Energy, Stamina & Performance -3PK",
-      "image": "https://i.ebayimg.com/images/g/FcMAAeSwTctqEpiY/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366430546505",
-      "price": "$49.95"
-    },
-    {
       "id": "366430548296",
       "title": "Alpha Xploder Capsules for Men, Advanced Formula for Male Health & Energy 60ct",
       "image": "https://i.ebayimg.com/images/g/RZoAAeSwxChqEpmz/s-l1600.jpg",
@@ -17638,13 +17610,6 @@
       "image": "https://i.ebayimg.com/images/g/qHEAAeSwIDhqEpwa/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366430556100",
       "price": "$29.95"
-    },
-    {
-      "id": "366430556446",
-      "title": "PotenteMax Capsules, Potent Formula for Male Health, Stamina & Performance - 3PK",
-      "image": "https://i.ebayimg.com/images/g/kI0AAeSwmmlqEpwf/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366430556446",
-      "price": "$39.95"
     },
     {
       "id": "366430556862",
@@ -17843,13 +17808,6 @@
       "price": "$59.95"
     },
     {
-      "id": "366434900440",
-      "title": "Coco Burn Powder for Weight Loss & Energy, CocoBurn Fat-Burn Formula (30 Servs.)",
-      "image": "https://i.ebayimg.com/images/g/R7MAAeSwnUZqFX-b/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366434900440",
-      "price": "$39.95"
-    },
-    {
       "id": "366434900594",
       "title": "Coco Burn Powder for Weight Loss & Energy, CocoBurn Fat-Burn Formula - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/Wt4AAeSwPN5qFX-q/s-l1600.jpg",
@@ -17890,13 +17848,6 @@
       "image": "https://i.ebayimg.com/images/g/hRYAAeSwBspqFYLD/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366434925150",
       "price": "$39.95"
-    },
-    {
-      "id": "366434925629",
-      "title": "OtoHear Drops - Oto Hear Liquid Supplement Ear Health Hearing Support - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/uNsAAeSwn8tqFYLI/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366434925629",
-      "price": "$59.95"
     },
     {
       "id": "366436852399",
@@ -18401,6 +18352,13 @@
       "image": "https://i.ebayimg.com/images/g/684AAeSwarlqGeHr/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366442751089",
       "price": "$39.95"
+    },
+    {
+      "id": "366442751125",
+      "title": "Meta Burn Capsules, MetaBurn Supplement Burner Formula for Weight Loss - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/0l0AAeSwXk5qGeHx/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366442751125",
+      "price": "$59.95"
     },
     {
       "id": "366442781549",
@@ -18919,13 +18877,6 @@
       "image": "https://i.ebayimg.com/images/g/~rwAAeSwd51qHXXL/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366448211108",
       "price": "$39.95"
-    },
-    {
-      "id": "366448211526",
-      "title": "Solidus Max Capsules, SolidusMax Advanced Male Supplement for Men - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/XMIAAeSw~hNqHXXR/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366448211526",
-      "price": "$59.95"
     },
     {
       "id": "366448236564",
@@ -20062,13 +20013,6 @@
       "price": "$59.95"
     },
     {
-      "id": "366482362776",
-      "title": "SugarVita Gummies, Advanced Formula, Healthy Blood & Metabolic Balance 60ct",
-      "image": "https://i.ebayimg.com/images/g/J50AAeSwwlRqMO1v/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366482362776",
-      "price": "$19.95"
-    },
-    {
       "id": "366482362892",
       "title": "SugarVita Gummies, Advanced Formula, Healthy Blood & Metabolic Balance - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/vsgAAeSwF0pqMO10/s-l1600.jpg",
@@ -20797,6 +20741,13 @@
       "price": "$39.95"
     },
     {
+      "id": "366485746295",
+      "title": "Trimoryn Capsules, Advanced Weight Loss Pills & Metabolism Support - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/w0IAAeSwt1ZqMr25/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366485746295",
+      "price": "$59.95"
+    },
+    {
       "id": "366485759048",
       "title": "ResveraBurn Capsules, Resvera Burn Advanced Weight Loss, Fat Burner Formula 60ct",
       "image": "https://i.ebayimg.com/images/g/awoAAeSwXMpqMsLz/s-l1600.jpg",
@@ -21462,6 +21413,13 @@
       "price": "$39.95"
     },
     {
+      "id": "366512132226",
+      "title": "HyperPrime Capsules for Men - Hyper Prime Energy & Performance Male Support 60ct",
+      "image": "https://i.ebayimg.com/images/g/vsIAAeSw4qRqQ1EL/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366512132226",
+      "price": "$19.95"
+    },
+    {
       "id": "366512134726",
       "title": "HyperPrime Capsules for Men - Hyper Prime Energy & Male Performance - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/vWgAAeSwbg9qQ1EP/s-l1600.jpg",
@@ -21579,6 +21537,13 @@
       "image": "https://i.ebayimg.com/images/g/rAEAAeSwn0ZqQ4XO/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366512498718",
       "price": "$29.95"
+    },
+    {
+      "id": "366512498865",
+      "title": "BurnShift Capsules, Burn Shift Pills, Energy & Weight Loss Support - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/5X8AAeSwT3JqQ4XQ/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366512498865",
+      "price": "$39.95"
     },
     {
       "id": "366512499110",
@@ -21861,6 +21826,13 @@
       "price": "$19.95"
     },
     {
+      "id": "366525359037",
+      "title": "GlucoZenith Capsules, Gluco Zenith Blood Support & Balance Supplement - 2 Pack",
+      "image": "https://i.ebayimg.com/images/g/BREAAeSwg9dqS3CQ/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366525359037",
+      "price": "$29.95"
+    },
+    {
       "id": "366525359293",
       "title": "GlucoZenith Capsules, Gluco Zenith Blood Support & Balance Supplement - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/8ygAAeSw94lqS3Gz/s-l1600.jpg",
@@ -21915,6 +21887,13 @@
       "image": "https://i.ebayimg.com/images/g/~l4AAeSwhyJqS4Ws/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366525436280",
       "price": "$29.95"
+    },
+    {
+      "id": "366525436872",
+      "title": "Glycoguard Pro  Capsules, Glyco Guard Pro Advanced Blood Support Formula - 3Pack",
+      "image": "https://i.ebayimg.com/images/g/Vi0AAeSwVu9qS4Wx/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366525436872",
+      "price": "$39.95"
     },
     {
       "id": "366525436916",
@@ -22232,6 +22211,13 @@
       "price": "$59.95"
     },
     {
+      "id": "366526169944",
+      "title": "VirilSense Advanced for Men - Male Vitality Supplement Pills 60ct",
+      "image": "https://i.ebayimg.com/images/g/poIAAeSwBoFqS-cW/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366526169944",
+      "price": "$19.95"
+    },
+    {
       "id": "366526170061",
       "title": "VirilSense Advanced for Men - Male Vitality Supplement Pills - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/XQ8AAeSwgFhqS-cb/s-l1600.jpg",
@@ -22414,13 +22400,6 @@
       "price": "$39.95"
     },
     {
-      "id": "366526257370",
-      "title": "Primal Brain Capsules, Advanced Formula, Memory & Brain Supplement - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/5YoAAeSwrBNqS~Ls/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366526257370",
-      "price": "$59.95"
-    },
-    {
       "id": "366526264250",
       "title": "Primal Brain Powder – PrimalBrain Brain Support Supplement (30 Servs.)",
       "image": "https://i.ebayimg.com/images/g/4AMAAeSwHbVqS~UD/s-l1600.jpg",
@@ -22545,6 +22524,13 @@
       "image": "https://i.ebayimg.com/images/g/8igAAeSw909qTOa9/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366527658610",
       "price": "$29.95"
+    },
+    {
+      "id": "366527658750",
+      "title": "AlphaSteel Capsules, Alpha Steel Vitality, Stamina & Male Wellness Pills -3 Pack",
+      "image": "https://i.ebayimg.com/images/g/yuEAAeSwsUZqTObB/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366527658750",
+      "price": "$39.95"
     },
     {
       "id": "366527658937",
@@ -22832,13 +22818,6 @@
       "image": "https://i.ebayimg.com/images/g/OJcAAeSw7VBqTR3q/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366528122511",
       "price": "$39.95"
-    },
-    {
-      "id": "366528122553",
-      "title": "Health RX Capsules, HealthRX Blood Support, Nutritional Formula - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/UssAAeSwT3JqTR3u/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366528122553",
-      "price": "$59.95"
     },
     {
       "id": "366528136416",
@@ -23618,13 +23597,6 @@
       "price": "$19.95"
     },
     {
-      "id": "366542055555",
-      "title": "Erepower Caps for Men - Advanced Male Power Support Supplement - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/QOMAAeSw~gZqVjgZ/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366542055555",
-      "price": "$29.95"
-    },
-    {
       "id": "366542056321",
       "title": "Erepower Caps for Men - Advanced Male Power Support Supplement - 3 Pack",
       "image": "https://i.ebayimg.com/images/g/1-4AAeSw-4NqVjgb/s-l1600.jpg",
@@ -24360,13 +24332,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366544580018",
-      "title": "Insucalmx Capsules, Natural Blood Support & Metabolic Balance - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/sCAAAeSwAY9qV8fL/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366544580018",
-      "price": "$39.95"
-    },
-    {
       "id": "366544580041",
       "title": "Insucalmx Capsules, Natural Blood Support & Metabolic Balance - 5 Pack",
       "image": "https://i.ebayimg.com/images/g/FJMAAeSwh0NqV8fU/s-l1600.jpg",
@@ -24512,6 +24477,13 @@
       "image": "https://i.ebayimg.com/images/g/qYYAAeSwS~JqV8-E/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366544621352",
       "price": "$59.95"
+    },
+    {
+      "id": "366544625461",
+      "title": "Jelly Force Gummies, JellyForce Supplement for Men, Male Health Support 60ct",
+      "image": "https://i.ebayimg.com/images/g/c2cAAeSwt4FqV9Ea/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366544625461",
+      "price": "$19.95"
     },
     {
       "id": "366544625682",
@@ -24939,6 +24911,13 @@
       "image": "https://i.ebayimg.com/images/g/3VwAAeSwWXRqWqbs/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366549166253",
       "price": "$19.95"
+    },
+    {
+      "id": "366549166542",
+      "title": "BurnForce Capsules, Advanced Fat Burn Force Formula for Weight Loss - 2 Pack",
+      "image": "https://i.ebayimg.com/images/g/8ZcAAeSw65BqWqci/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366549166542",
+      "price": "$29.95"
     },
     {
       "id": "366549166786",
@@ -26096,6 +26075,13 @@
       "price": "$29.95"
     },
     {
+      "id": "366573460593",
+      "title": "Redustar Capsules, Healthy Body Support and Weight Management - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/sGAAAeSwcUpqan3-/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366573460593",
+      "price": "$39.95"
+    },
+    {
       "id": "366573460761",
       "title": "Redustar Capsules, Healthy Body Support and Weight Management - 5 Pack",
       "image": "https://i.ebayimg.com/images/g/fXAAAeSwx71qan4C/s-l1600.jpg",
@@ -26332,13 +26318,6 @@
       "image": "https://i.ebayimg.com/images/g/Vs0AAeSwrptqa2BS/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366574781933",
       "price": "$39.95"
-    },
-    {
-      "id": "366574781948",
-      "title": "Peak State Male Capsules, Advanced Formula Nutrition Support for Men - 2 Pack",
-      "image": "https://i.ebayimg.com/images/g/EBoAAeSw7dlqa2BJ/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366574781948",
-      "price": "$29.95"
     },
     {
       "id": "366574781965",
@@ -27069,13 +27048,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366590930329",
-      "title": "Burntide Advanced Gummies, Weight Loss Support & Fat Burner Gummy - 3 Pack",
-      "image": "https://i.ebayimg.com/images/g/-ZcAAeSwy0VqdOnK/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366590930329",
-      "price": "$39.95"
-    },
-    {
       "id": "366592533190",
       "title": "JointySave Capsules, Natural Joint Health & Mobility Support 60ct",
       "image": "https://i.ebayimg.com/images/g/xEIAAeSw1~lqdg3a/s-l1600.jpg",
@@ -27095,13 +27067,6 @@
       "image": "https://i.ebayimg.com/images/g/yokAAeSwSG9qdg3j/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366592533318",
       "price": "$39.95"
-    },
-    {
-      "id": "366592533500",
-      "title": "JointySave Capsules, Natural Joint Health & Mobility Support - 5 Pack",
-      "image": "https://i.ebayimg.com/images/g/jwgAAeSwhP1qdg3o/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366592533500",
-      "price": "$59.95"
     },
     {
       "id": "366592597470",
@@ -27662,6 +27627,13 @@
       "image": "https://i.ebayimg.com/images/g/kbYAAeSwBXxqfHTq/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366601058304",
       "price": "$39.95"
+    },
+    {
+      "id": "366601058409",
+      "title": "Tinnuva Capsules, Advanced Hearing, Ear Health & Tinnitus Support - 5 Pack",
+      "image": "https://i.ebayimg.com/images/g/SBsAAeSwoTxqfHTw/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366601058409",
+      "price": "$59.95"
     },
     {
       "id": "366601089081",
@@ -29293,13 +29265,6 @@
       "image": "https://i.ebayimg.com/images/g/RQ4AAeSw8rhqhBHK/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366613066553",
       "price": "$19.95"
-    },
-    {
-      "id": "366613066558",
-      "title": "MilitaryHoney Gummies, Advanced Formula for Men, Male Nutrition Support -2 Pack",
-      "image": "https://i.ebayimg.com/images/g/ZpYAAeSwS8tqhBHR/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366613066558",
-      "price": "$29.95"
     },
     {
       "id": "366613066605",
@@ -31724,6 +31689,13 @@
       "price": "$59.95"
     },
     {
+      "id": "366653959820",
+      "title": "Bladder Control Capsules, Men's Prostate & Urinary Wellness Support 60ct",
+      "image": "https://i.ebayimg.com/images/g/0EQAAeSwVZ5qnogp/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366653959820",
+      "price": "$19.95"
+    },
+    {
       "id": "366653959870",
       "title": "Bladder Control Capsules, Men's Prostate & Urinary Wellness Support - 2 Pack",
       "image": "https://i.ebayimg.com/images/g/c20AAeSwpfhqnogu/s-l1600.jpg",
@@ -32459,6 +32431,13 @@
       "price": "$29.95"
     },
     {
+      "id": "366657859733",
+      "title": "RiseFuel Powder for Men - Rise Fuel Male Vitality & Wellness Support - 3 Pack",
+      "image": "https://i.ebayimg.com/images/g/zXcAAeSwpPFqoQpm/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366657859733",
+      "price": "$39.95"
+    },
+    {
       "id": "366657859865",
       "title": "RiseFuel Powder for Men - Rise Fuel Male Vitality & Wellness Support - 5 Pack",
       "image": "https://i.ebayimg.com/images/g/x~UAAeSw73ZqoQps/s-l1600.jpg",
@@ -32534,6 +32513,13 @@
       "image": "https://i.ebayimg.com/images/g/bUoAAeSwWrpqoQ-J/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366657893701",
       "price": "$39.95"
+    },
+    {
+      "id": "366657893843",
+      "title": "SodaFit Pro Capsules, Daily Weight Management & Metabolism Support (5 Pack)",
+      "image": "https://i.ebayimg.com/images/g/DdoAAeSwezVqoQ-P/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366657893843",
+      "price": "$59.95"
     },
     {
       "id": "366657905475",
@@ -33621,13 +33607,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366670549547",
-      "title": "ExiTide Capsules - Premium Weight Management Support Supplement Pills (3 Pack)",
-      "image": "https://i.ebayimg.com/images/g/Hl0AAeSw2WZqqT68/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366670549547",
-      "price": "$39.95"
-    },
-    {
       "id": "366670549595",
       "title": "ExiTide Capsules - Premium Weight Management Support Supplement Pills (5 Pack)",
       "image": "https://i.ebayimg.com/images/g/QcYAAeSwu5VqqT7C/s-l1600.jpg",
@@ -34130,6 +34109,13 @@
       "image": "https://i.ebayimg.com/images/g/vqAAAeSwz-pqsiHY/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366684141171",
       "price": "$29.95"
+    },
+    {
+      "id": "366684141246",
+      "title": "Melt Lean Drops - Weight Loss & Metabolism Support for Body Balance (3 Pack)",
+      "image": "https://i.ebayimg.com/images/g/sxkAAeSwhnFqsiHd/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366684141246",
+      "price": "$39.95"
     },
     {
       "id": "366684141324",
@@ -34851,13 +34837,6 @@
       "image": "https://i.ebayimg.com/images/g/NfYAAeSwj5pqtWmC/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366689853501",
       "price": "$19.95"
-    },
-    {
-      "id": "366689855202",
-      "title": "SodaMelt Gummies - Soda Melt Weight Management & Daily Metabolism Support (2 PK)",
-      "image": "https://i.ebayimg.com/images/g/PT4AAeSwXrdqtWmd/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366689855202",
-      "price": "$29.95"
     },
     {
       "id": "366689855833",
@@ -35749,13 +35728,6 @@
       "price": "$39.95"
     },
     {
-      "id": "366702295137",
-      "title": "SlimSet Capsules - Weight Loss Support & Metabolism for Daily Body Balance (5PK)",
-      "image": "https://i.ebayimg.com/images/g/SU0AAeSwHeFqvU4e/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366702295137",
-      "price": "$59.95"
-    },
-    {
       "id": "366702314535",
       "title": "Soda Horse Peak Gummies - Advanced Nutrition For Men, Male Supplement 60ct",
       "image": "https://i.ebayimg.com/images/g/ReQAAeSwhp5qvVA8/s-l1600.jpg",
@@ -36512,13 +36484,6 @@
       "price": "$19.95"
     },
     {
-      "id": "366715460770",
-      "title": "Retride Capsules - Advanced Formula for Healthy Digestion & Metabolism (2 Pack)",
-      "image": "https://i.ebayimg.com/images/g/CPkAAeSwS3ZqxOmG/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366715460770",
-      "price": "$29.95"
-    },
-    {
       "id": "366715460875",
       "title": "Retride Capsules - Advanced Formula for Healthy Digestion & Metabolism (3 Pack)",
       "image": "https://i.ebayimg.com/images/g/gTwAAeSwk7BqxOmM/s-l1600.jpg",
@@ -36552,13 +36517,6 @@
       "image": "https://i.ebayimg.com/images/g/F-EAAeSwF1xqxWPT/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366716710900",
       "price": "$39.95"
-    },
-    {
-      "id": "366716711007",
-      "title": "YoBloom Drops - Healthy Weight Management, Energy & Wellness Support (5 Pack)",
-      "image": "https://i.ebayimg.com/images/g/B2gAAeSwX4hqxWPa/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366716711007",
-      "price": "$59.95"
     },
     {
       "id": "366716757266",
@@ -36981,6 +36939,13 @@
       "price": "$29.95"
     },
     {
+      "id": "366721115312",
+      "title": "Maxeron Capsules - Advanced Formula for Men, Male Vitality Support Pills (3Pack)",
+      "image": "https://i.ebayimg.com/images/g/r~AAAeSwwgdqx~rZ/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366721115312",
+      "price": "$39.95"
+    },
+    {
       "id": "366721115368",
       "title": "Maxeron Capsules - Advanced Formula for Men, Male Vitality Support Pills (5Pack)",
       "image": "https://i.ebayimg.com/images/g/OeAAAeSwXS9qx~rf/s-l1600.jpg",
@@ -37329,6 +37294,13 @@
       "image": "https://i.ebayimg.com/images/g/EQ4AAeSw9n9qzSkX/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366729539563",
       "price": "$39.95"
+    },
+    {
+      "id": "366729539816",
+      "title": "VitaFirm Capsules for Men, Vita Firm Pills Advanced Nutrition Male Support (5PK)",
+      "image": "https://i.ebayimg.com/images/g/G-kAAeSw0lhqzSkc/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366729539816",
+      "price": "$59.95"
     },
     {
       "id": "366729556399",
@@ -38297,13 +38269,6 @@
       "price": "$19.95"
     },
     {
-      "id": "366763849335",
-      "title": "Glucose Burn Capsules - Advanced Blood Support & Metabolic Balance (2 Pack)",
-      "image": "https://i.ebayimg.com/images/g/s5QAAeSwpphq4E1K/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366763849335",
-      "price": "$29.95"
-    },
-    {
       "id": "366763849572",
       "title": "Glucose Burn Capsules - Advanced Blood Support & Metabolic Balance (3 Pack)",
       "image": "https://i.ebayimg.com/images/g/jZoAAeSw6wJq4E1R/s-l1600.jpg",
@@ -39242,13 +39207,6 @@
       "price": "$29.95"
     },
     {
-      "id": "366789648958",
-      "title": "SugarBind Capsules - Sugar Bind Pills, Daily Blood Support Supplement (3 Pack)",
-      "image": "https://i.ebayimg.com/images/g/-4MAAeSw~epq7YfA/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366789648958",
-      "price": "$39.95"
-    },
-    {
       "id": "366789649050",
       "title": "SugarBind Capsules - Sugar Bind Pills, Daily Blood Support Supplement (5 Pack)",
       "image": "https://i.ebayimg.com/images/g/uuMAAeSwGtJq7YfD/s-l1600.jpg",
@@ -39361,18 +39319,18 @@
       "price": "$19.95"
     },
     {
-      "id": "366792359987",
-      "title": "Stallion Force Gummies for Men - StallionForce Male Performance Support (2 Pack)",
-      "image": "https://i.ebayimg.com/images/g/LBUAAeSwhrlq7vbM/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366792359987",
-      "price": "$29.95"
-    },
-    {
       "id": "366792360110",
       "title": "Stallion Force Gummies for Men - StallionForce Male Performance Support (3 Pack)",
       "image": "https://i.ebayimg.com/images/g/PrQAAeSwhRxq7vbT/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366792360110",
       "price": "$39.95"
+    },
+    {
+      "id": "366792365515",
+      "title": "Glyco Zen Drops - GlycoZen Blood Support & Natural Balance Supplement (30 servs)",
+      "image": "https://i.ebayimg.com/images/g/DgIAAeSwXAdq7vgi/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366792365515",
+      "price": "$19.95"
     },
     {
       "id": "366792365756",
@@ -39830,6 +39788,13 @@
       "price": "$39.95"
     },
     {
+      "id": "366805354101",
+      "title": "Glucavix Capsules - Daily Blood Support & Metabolic Balance Pills (5 Pack)",
+      "image": "https://i.ebayimg.com/images/g/VR8AAeSwDoxq9f62/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366805354101",
+      "price": "$59.95"
+    },
+    {
       "id": "366805369139",
       "title": "PeakSoda Gummies for Men - Peak Soda Male Performance Support Supplement 60ct",
       "image": "https://i.ebayimg.com/images/g/bMUAAeSw1jdq9gAI/s-l1600.jpg",
@@ -39933,13 +39898,6 @@
       "image": "https://i.ebayimg.com/images/g/e~wAAeSw98Jq9xsD/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366807506658",
       "price": "$59.95"
-    },
-    {
-      "id": "366807520186",
-      "title": "Mind Safe Capsules - MindSafe Supplement, Advanced Brain Memory Pills (60 Count)",
-      "image": "https://i.ebayimg.com/images/g/bXoAAeSw5K5q9xyx/s-l1600.jpg",
-      "url": "https://www.ebay.com/itm/366807520186",
-      "price": "$19.95"
     },
     {
       "id": "366807520266",
@@ -40766,6 +40724,13 @@
       "image": "https://i.ebayimg.com/images/g/MbQAAeSw63trJCjl/s-l1600.jpg",
       "url": "https://www.ebay.com/itm/366888868274",
       "price": "$29.95"
+    },
+    {
+      "id": "366888868307",
+      "title": "Cartilyn Capsules - Advanced Joint Support for Healthy Joints & Comfort (3 Pack)",
+      "image": "https://i.ebayimg.com/images/g/6M4AAeSwyolrJCjt/s-l1600.jpg",
+      "url": "https://www.ebay.com/itm/366888868307",
+      "price": "$39.95"
     },
     {
       "id": "366888868340",
